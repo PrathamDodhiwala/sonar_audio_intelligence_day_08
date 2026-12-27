@@ -1,4 +1,9 @@
 
+[![Watch the demo](media/poster.jpg)](media/demo.mp4)
+
+▶ **[Watch the demo video](media/demo.mp4)**
+
+
 # SONAR — Audio Intelligence Lab
 
 Day 8 of the 60-Day End-of-Year Project Marathon.
